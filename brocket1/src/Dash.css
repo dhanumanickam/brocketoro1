@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.page {
+  min-height: 100vh;
+  min-width: 90vw;
+  background: #f6f8fc;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  background: #fff;
+  display: flex;
+  padding: 14px 40px;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #2563eb;
+}
+
+/* .logo-box {
+  width: 28px;
+  height: 28px;
+  background: #2563eb;
+  border-radius: 6px;
+} */
+
+.nav-links Link{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.link1{
+  margin: 0 15px;
+  cursor: pointer;
+  color: #666;
+  padding:5px;
+}
+.link1:hover{
+  background:blue;
+  color: white;
+  border:2px solid black;
+  border-radius: 10px;
+}
+
+.active {
+  background:blue;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 10px;
+  border:2px solid black;
+} 
+.active:hover{
+  color: white;
+}
+.fall-text {
+  display: inline-block;
+  animation: fall 0.6s ease-out forwards;
+  transform: translateY(-50px);
+  opacity: 0;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+
+.content {
+  flex: 1;
+  padding: 50px;
+}
+
+.content h1 {
+  font-size: 32px;
+}
+
+.section {
+  margin-top: 40px;
+}
+
+.section h2 {
+  margin-bottom: 8px;
+}
+
+.section p {
+  color: #6b7280;
+}
+
+.footer {
+  background: #fff;
+  padding: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.footer div {
+  margin: 8px 0;
+}
+
+.footer a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: inherit;
+}
